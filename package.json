@@ -24,7 +24,7 @@
     "node-red"
   ],
   "peerDependencies": {
-    "@flowfuse/node-red-dashboard": ">=1.39.1"
+    "@flowfuse/node-red-dashboard": ">=1.40.0"
   },
   "license": "SEE LICENSE IN LICENSE"
 }
