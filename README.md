@@ -2,6 +2,10 @@
 
 This repository contains a Node-RED Dashboard 2.0 plugin that enhances events emitted from Dashboard with user data. This plugin is designed to be used with FlowFuse, and utilises the `req.session.user` object that is made available by the FlowFuse `nr-launcher` project.
 
+## Requirements
+
+This plugin requires `@flowfuse/node-red-dashboard` version 1.40.0 or later.
+
 ## Checking Installation
 
 Dashboard 2.0 will list the FlowFuse plugin in the "Client Data" tab of the Dashboard Sidebar. If you do not see the plugin listed there, then the plugin is not installed correctly, and the `msg._client.user` object will not be available to you.
