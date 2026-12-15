@@ -4,7 +4,7 @@ This repository contains a Node-RED Dashboard 2.0 plugin that enhances events em
 
 ## Requirements
 
-This plugin requires `@flowfuse/node-red-dashboard` version 1.39.1 or later.
+This plugin requires `@flowfuse/node-red-dashboard` version 1.40.0 or later.
 
 ## Checking Installation
 
